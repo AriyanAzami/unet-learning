@@ -48,10 +48,11 @@ def predict_single_image(image_path, model_path, device="cuda"):
     print("Success! Saved result to 'prediction_result.png'")
 
 if __name__ == "__main__":
-    # Create a dummy image just to test the code
-    dummy_img = Image.new('RGB', (500, 500), color = 'red')
-    dummy_img.save("test_input.jpg")
+    # --- DELETE OR COMMENT OUT THESE TWO LINES ---
+    # dummy_img = Image.new('RGB', (500, 500), color = 'red')
+    # dummy_img.save("test_input.jpg")
+    # ---------------------------------------------
 
-    # Run the prediction
-    # Note: Since we haven't trained a model yet, the result will be random noise.
-    predict_single_image("test_input.jpg", "my_checkpoint.pth.tar", device="cpu")
+    # Now make sure your own 'test_input.jpg' is in the folder before running!
+    # Also, update the filename here if your image is named differently (e.g., "cat.jpg")
+    predict_single_image("test_input.jpg", "my_pet_model.pth", device="cpu")

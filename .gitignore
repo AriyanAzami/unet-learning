@@ -1,0 +1,6 @@
+*.pth
+__pycache__/
+venv/
+data/
+prediction_result.png
+test_input.jpg
